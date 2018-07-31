@@ -1,4 +1,4 @@
-`<?php
+    <?php
         $appid = '微信公众号的appid';
         $appsecret = '微信公众号的appsecret';
         $url = "https://api.weixin.qq.com/cgi-bin/token?grant_type=client_credential&appid={$appid}&secret=$appsecret";
@@ -14,4 +14,4 @@
         $expires_in = $jsoninfo["expires_in"];
         var_dump($access_token);
         var_dump($expires_in);
-    ?>`
+    ?>
